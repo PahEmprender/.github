@@ -1,133 +1,31 @@
-# Pahemprender 🌱
+# Fundación Pah Emprender
 
-## Software para Todos | Software for Everyone
+## Español
 
-[![GitHub](https://img.shields.io/badge/GitHub-pahemprender-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pahemprender)
-[![Email](https://img.shields.io/badge/Email-info@pahemprender.org-green?style=for-the-badge&logo=mail.ru&logoColor=white)](mailto:hello@pahemprender.org)
-[![Website](https://img.shields.io/badge/Website-pahemprender.org-brightgreen?style=for-the-badge&logo=globe)](https://pahemprender.org)
+Somos una [fundación sin ánimo de lucro](https://pahemprender.org/fundacion/) de Barranquilla, Colombia. Desarrollamos herramientas gratuitas para personas que están empezando un negocio, especialmente en América Latina.
 
----
+### Herramientas
 
-### 🌟 Nuestra Misión | Our Mission
+Las cuatro herramientas **están en desarrollo**. El [sitio oficial](https://pahemprender.org/herramientas/) describe el alcance previsto de cada una.
 
-Pahemprender es una organización sin ánimo de lucro dedicada a democratizar el acceso a herramientas tecnológicas empresariales. Construimos y distribuimos software básico esencial que cualquier emprendedor o familia puede utilizar para iniciar y gestionar su propio negocio, independientemente de su nivel técnico o recursos económicos.
+- [Vender](https://pahemprender.org/herramientas/vender/) para organizar clientes, preparar cotizaciones y darles seguimiento.
+- [Organizar](https://pahemprender.org/herramientas/organizar/) para gestionar tareas y llevar un inventario básico.
+- [Entender](https://pahemprender.org/herramientas/entender/) para revisar ingresos y gastos y tomar decisiones.
+- [Crecer](https://pahemprender.org/herramientas/crecer/) para preparar el siguiente paso del negocio a partir de las otras tres herramientas.
 
-*Pahemprender is a non-profit organization dedicated to democratizing access to business technology tools. We build and distribute essential basic software that any entrepreneur or family can use to start and manage their own business, regardless of their technical level or economic resources.*
+[Contacto oficial](https://pahemprender.org/contacto/) · [holamundo@pahemprender.org](mailto:holamundo@pahemprender.org)
 
----
+## English
 
-### 💡 Nuestra Visión | Our Vision
+We are a [nonprofit foundation](https://pahemprender.org/en/about/) based in Barranquilla, Colombia. We develop free tools for people starting a business, especially in Latin America.
 
-Un mundo donde la tecnología no sea una barrera para emprender, sino un catalizador que permita a cualquier persona con una idea viable convertirla en una empresa funcional y sostenible.
+### Tools
 
-*A world where technology is not a barrier to entrepreneurship, but a catalyst that allows anyone with a viable idea to turn it into a functional and sustainable business.*
+All four tools **are in development**. The [official website](https://pahemprender.org/en/tools/) describes the planned scope of each tool.
 
----
+- [Sell](https://pahemprender.org/en/tools/sell/) to manage customer records, prepare quotes, and follow up.
+- [Organize](https://pahemprender.org/en/tools/organize/) to manage tasks and keep track of basic inventory.
+- [Understand](https://pahemprender.org/en/tools/understand/) to review income and expenses and make decisions.
+- [Grow](https://pahemprender.org/en/tools/grow/) to plan the next step for the business using the other three tools.
 
-### 🎯 Objetivos | Objectives
-
-- **Desarrollar un ecosistema completo de software empresarial** | *Develop a complete business software ecosystem*
-- **Eliminar barreras tecnológicas para emprendedores** | *Eliminate technological barriers for entrepreneurs*
-- **Fomentar la creación de empresas familiares y microempresas** | *Promote the creation of family businesses and microenterprises*
-- **Crear un modelo sostenible de desarrollo de software libre** | *Create a sustainable model for free software development*
-- **Construir una comunidad activa de usuarios y colaboradores** | *Build an active community of users and contributors*
-- **Mantener la independencia tecnológica y financiera** | *Maintain technological and financial independence*
-
----
-
-### 💻 Nuestro Software | Our Software
-
-Estamos desarrollando un conjunto integrado de aplicaciones que cubren todas las necesidades básicas de gestión empresarial:
-
-*We are developing an integrated set of applications that cover all basic business management needs:*
-
-```
-📊 Pahemprender Suite
-├── 📝 Gestión de Clientes | Customer Management
-├── 💰 Facturación y Ventas | Billing and Sales
-├── 📦 Control de Inventario | Inventory Control
-├── 📈 Contabilidad Básica | Basic Accounting
-├── 📱 Marketing Digital | Digital Marketing
-├── 📆 Planificación y Proyectos | Planning and Projects
-└── 📊 Análisis de Negocio | Business Analytics
-```
-
-Características clave de nuestro software:
-
-*Key features of our software:*
-
-- **Integración completa** | *Complete integration*
-- **Diseño intuitivo para no-técnicos** | *Intuitive design for non-technical users*
-- **Funciona con conectividad limitada** | *Works with limited connectivity*
-- **Escalable con el crecimiento del negocio** | *Scalable with business growth*
-- **Independencia tecnológica** | *Technological independence*
-- **Comunidad de soporte** | *Support community*
-
----
-
-### 🤝 Modelo de Sostenibilidad | Sustainability Model
-
-Pahemprender opera bajo un modelo único que asegura su sostenibilidad mientras mantiene su compromiso con la accesibilidad:
-
-*Pahemprender operates under a unique model that ensures its sustainability while maintaining its commitment to accessibility:*
-
-- **Software básico gratuito** | *Free basic software*
-- **Servicios premium opcionales** | *Optional premium services*
-- **Capacitación y soporte especializado** | *Training and specialized support*
-- **Donaciones voluntarias** | *Voluntary donations*
-- **Alianzas estratégicas** | *Strategic alliances*
-
-Todos los ingresos generados se reinvierten en el desarrollo y mejora del software.
-
-*All income generated is reinvested in the development and improvement of the software.*
-
----
-
-### 🌍 Impacto Social | Social Impact
-
-Pahemprender busca generar un impacto transformador en múltiples dimensiones:
-
-*Pahemprender seeks to generate transformative impact in multiple dimensions:*
-
-- **Democratización del emprendimiento** | *Democratization of entrepreneurship*
-- **Formalización empresarial** | *Business formalization*
-- **Aumento de productividad en microempresas** | *Increased productivity in microenterprises*
-- **Generación de empleo** | *Job creation*
-- **Reducción de la brecha digital** | *Reduction of the digital divide*
-- **Empoderamiento económico de comunidades vulnerables** | *Economic empowerment of vulnerable communities*
-
----
-
-### 🚀 Proyectos Actuales | Current Projects
-
-- **pe-support**: Repositorio público para tickets de soporte, solicitudes de funcionalidades y preguntas generales.
-- **dotent-ddd-template**: Plantilla de arquitectura Domain-Driven Design para aplicaciones .NET.
-
----
-
-### 👥 Únete a Nosotros | Join Us
-
-Pahemprender es un proyecto colaborativo y abierto. Puedes contribuir de múltiples formas:
-
-*Pahemprender is a collaborative and open project. You can contribute in multiple ways:*
-
-- **Desarrollo de software** | *Software development*
-- **Documentación y tutoriales** | *Documentation and tutorials*
-- **Traducción a otros idiomas** | *Translation to other languages*
-- **Pruebas y reporte de errores** | *Testing and bug reporting*
-- **Difusión y alcance comunitario** | *Outreach and community engagement*
-
----
-
-### 📫 Contacto | Contact
-
-- 📧 **Email**: [info@pahemprender.org](mailto:hola@pahemprender.org)
-- 🌐 **Website**: [https://pahemprender.org](https://pahemprender.org)
-- 💬 **Foro Comunitario**: [community.pahemprender.org](https://community.pahemprender.org)
-
----
-
-<p align="center">
-  <i>Empoderando emprendedores a través de la tecnología accesible.</i><br>
-  <i>Empowering entrepreneurs through accessible technology.</i>
-</p>
+[Official contact](https://pahemprender.org/en/contact/) · [holamundo@pahemprender.org](mailto:holamundo@pahemprender.org)
